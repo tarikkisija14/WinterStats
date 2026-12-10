@@ -1,0 +1,11 @@
+namespace WinterStats.Model.Responses;
+
+public class WcPointsScaleResponse
+{
+    public int Id { get; set; }
+    public int SeasonId { get; set; }
+    public int DisciplineId { get; set; }
+    public string EventType { get; set; } = string.Empty;
+    public int Rank { get; set; }
+    public int Points { get; set; }
+}
