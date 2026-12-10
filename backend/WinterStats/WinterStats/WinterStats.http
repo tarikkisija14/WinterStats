@@ -1,0 +1,6 @@
+@WinterStats_HostAddress = http://localhost:5053
+
+GET {{WinterStats_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
